@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website presentasi kelompok TIK — profil anggota dan hasil proyek e-commerce.">
+  <title>Kelompok TIK | Digital Team</title>
+  <link rel="shortcut icon"
+    href="https://media.istockphoto.com/id/534025825/id/vektor/gambar-teknologi-bola-dunia.jpg?s=612x612&w=is&k=20&c=_DELEjTSCLCISSmdtOGuSkQPJStnRnum5u8VDW90FWQ="
+    type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#home">TIK<span>.</span>TEAM</a>
+        <div style="display:flex;align-items:center;gap:10px">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan mode terang"><span
+              id="themeIcon">☀</span><span id="themeLabel">Mode Terang</span></button>
+          <button class="menu" id="menuBtn" aria-label="Buka menu">☰</button>
+        </div>
+        <div class="navlinks" id="navLinks"><a href="#home">Beranda</a><a href="#anggota">Anggota</a><a
+            href="#proyek">Proyek E-Commerce</a><a href="#tentang">Tentang</a></div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="container hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> Tugas Kelompok Teknologi Informasi</div>
+        <h1>Membangun ide,<br><span class="gradient">menciptakan solusi.</span></h1>
+        <p>Kami adalah tim yang berkolaborasi, belajar, dan berkreasi melalui teknologi. Website ini menjadi ruang untuk
+          memperkenalkan anggota kelompok serta menampilkan hasil proyek e-commerce kami.</p>
+        <div class="actions"><a class="btn primary" href="#proyek">Lihat Proyek ↗</a><a class="btn"
+            href="#anggota">Kenali Tim</a></div>
+      </div>
+      <div class="hero-card">
+        <div class="code-top"><i></i><i></i><i></i></div>
+        <div class="code-label">Our team overview</div>
+        <div class="code-big">Teamwork = <span class="gradient">Progress</span></div>
+        <div class="stat-grid">
+          <div class="stat"><strong>05</strong><small>Anggota kelompok</small></div>
+          <div class="stat"><strong>01</strong><small>Proyek e-commerce</small></div>
+          <div class="stat"><strong>100%</strong><small>Kolaborasi</small></div>
+          <div class="stat"><strong>2026</strong><small>Tahun proyek</small></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="anggota">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">The people behind it</div>
+            <h2>Kenali Anggota Tim</h2>
+          </div>
+          <p>Lima orang, satu tujuan. Kami berbagi peran dan bekerja sama untuk menyelesaikan proyek ini.</p>
+        </div>
+        <div class="members">
+          <article class="member reveal" style="transition-delay:0ms">
+            <div class="photo"><img src="foto/anggota-1.jpg" alt="Foto anggota 1"
+                onerror="this.remove();this.parentElement.innerHTML='<span class=&quot;initial&quot;>01</span>'"></div>
+            <h3>Faheyhan Antonio Mahendra</h3>
+            <p>Anggota Kelompok</p><span class="role">Design</span>
+          </article>
+          <article class="member reveal" style="transition-delay:90ms">
+            <div class="photo"><img src="foto/anggota-2.jpg" alt="Foto anggota 2"
+                onerror="this.remove();this.parentElement.innerHTML='<span class=&quot;initial&quot;>02</span>'"></div>
+            <h3>Fakhruna Amalia Khusna</h3>
+            <p>Anggota Kelompok</p><span class="role">Research</span>
+          </article>
+          <article class="member reveal" style="transition-delay:180ms">
+            <div class="photo"><img src="foto/anggota-3.jpg" alt="Foto anggota 3"
+                onerror="this.remove();this.parentElement.innerHTML='<span class=&quot;initial&quot;>03</span>'"></div>
+            <h3>Hafid Maulana Akbar</h3>
+            <p>Anggota Kelompok</p><span class="role">Development</span>
+          </article>
+          <article class="member reveal" style="transition-delay:270ms">
+            <div class="photo"><img src="foto/anggota-4.jpg" alt="Foto anggota 4"
+                onerror="this.remove();this.parentElement.innerHTML='<span class=&quot;initial&quot;>04</span>'"></div>
+            <h3>Kayla Luiza Vyrna</h3>
+            <p>Anggota Kelompok</p><span class="role">Documentation</span>
+          </article>
+          <article class="member reveal" style="transition-delay:360ms">
+            <div class="photo"><img src="foto/anggota-5.jpg" alt="Foto anggota 5"
+                onerror="this.remove();this.parentElement.innerHTML='<span class=&quot;initial&quot;>05</span>'"></div>
+            <h3>Silva Adinda Farkha Wilda</h3>
+            <p>Anggota Kelompok</p><span class="role">Design</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyek">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="kicker">Featured assignment</div>
+            <h2>Hasil Tugas E-Commerce</h2>
+          </div>
+          <p>Inilah proyek website toko online yang kami buat sebagai penerapan materi TIK.</p>
+        </div>
+        <div class="project-wrap">
+          <div class="project-visual reveal from-left">
+            <div class="mock-window">
+                <img src="foto/halaman.jpg.png" alt="Website E-Commerce">
+            </div>
+          </div>
+          <div class="project-info reveal from-right">
+            <div class="kicker">Project 01 / E-Commerce</div>
+            <h3>Nama Website Toko Online</h3>
+            <p>Website e-commerce ini dirancang untuk memberikan pengalaman berbelanja yang mudah dan nyaman. Pengunjung
+              dapat melihat katalog produk, mengenal detail barang, dan melakukan pemesanan sesuai fitur yang tersedia.
+            </p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span
+                class="tag">JavaScript</span><span class="tag">Responsive Design</span></div>
+            <a class="btn primary" href="https://kantin.projectfid.my.id" target="_blank" rel="noopener">Kunjungi Website ↗</a>
+            <p style="font-size:.76rem;margin-top:12px">Ganti tautan di atas dengan URL website e-commerce kelompok.</p>
+          </div>
+        </div>
+        <div class="details">
+          <div class="detail reveal" style="transition-delay:0ms"><b>Tujuan Proyek</b><span>Menerapkan keterampilan
+              dasar pembuatan website dalam bentuk toko online.</span></div>
+          <div class="detail reveal" style="transition-delay:100ms"><b>Teknologi</b><span>HTML untuk struktur, CSS untuk
+              tampilan, dan JavaScript untuk interaksi.</span></div>
+          <div class="detail reveal" style="transition-delay:200ms"><b>Kolaborasi</b><span>Setiap anggota berkontribusi
+              dalam proses perencanaan hingga penyelesaian.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <div class="container">
+        <div class="closing reveal">
+          <div>
+            <div class="kicker">Learn · Create · Collaborate</div>
+            <h2>Satu tim, banyak ide.</h2>
+            <p>Terima kasih telah mengunjungi halaman presentasi kelompok TIK kami.</p>
+          </div><a class="btn primary" href="#home">Kembali ke Atas ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner"><span>© 2026 TIK.TEAM — Kelompok TIK</span><span>Dibuat dengan semangat belajar
+        dan kolaborasi.</span></div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+
+</html>
